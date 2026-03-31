@@ -3,7 +3,13 @@
 .pioenvs/
 .piolibdeps/
 
-# VS Code
+# Старая папка Arduino IDE
+extruder_firmware/
+
+# Настройки Claude Code
+.claude/
+
+# VS Code личные настройки
 .vscode/extensions.json
 
 # OS
