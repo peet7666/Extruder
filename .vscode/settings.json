@@ -1,0 +1,16 @@
+{
+  "editor.formatOnSave": false,
+  "files.associations": {
+    "*.ino": "cpp"
+  },
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/**",
+    "${env:USERPROFILE}/.platformio/packages/**"
+  ],
+  "C_Cpp.default.defines": [
+    "ARDUINO=10816",
+    "ESP32"
+  ],
+  "editor.rulers": [100],
+  "editor.tabSize": 2
+}

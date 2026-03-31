@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(code --version)",
+      "Bash(pip show:*)",
+      "Bash(pio --version)",
+      "Bash(code --install-extension platformio.platformio-ide)",
+      "Bash(mkdir -p \"C:/Users/Peet_legion/Extruder/src\")",
+      "Bash(mkdir -p \"C:/Users/Peet_legion/Extruder/.vscode\")",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(git config:*)",
+      "Bash(\"C:/Users/Peet_legion/Extruder/.gitignore\":*)"
+    ]
+  }
+}
